@@ -1,0 +1,79 @@
+.academic-year-panel {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.academic-year-overview {
+  min-width: 220px;
+}
+
+.academic-year-overview h2 {
+  margin-bottom: 5px;
+}
+
+.academic-year-overview p,
+.academic-year-dialog > p {
+  color: #718198;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.academic-year-actions {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.academic-year-mode {
+  color: #52657e;
+  display: grid;
+  font-size: 10px;
+  gap: 5px;
+  min-width: 210px;
+}
+
+.academic-year-mode .tool-select {
+  margin: 0;
+}
+
+.academic-year-dialog {
+  max-width: 460px !important;
+  padding: 22px;
+}
+
+.academic-year-dialog h2 {
+  margin: 5px 0 8px;
+}
+
+.academic-year-dialog > p {
+  margin-bottom: 16px;
+}
+
+.academic-year-form .assignment-field {
+  margin: 0;
+}
+
+.academic-year-form .assignment-field input {
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .academic-year-panel {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .academic-year-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .academic-year-mode {
+    width: 100%;
+  }
+}

@@ -1,0 +1,18 @@
+@media (max-width: 1200px), (hover: none) and (pointer: coarse) {
+  .sidebar {
+    bottom: auto !important;
+    border-bottom: 1px solid #203854;
+    border-top: 0;
+    top: 63px !important;
+  }
+
+  .main-content > .topbar {
+    margin-bottom: 58px;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    top: 54px !important;
+  }
+}
